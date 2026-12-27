@@ -31,12 +31,14 @@ a { color: var(--accent); }
 .tabs a { display: inline-block; padding: 6px 14px; border: 1px solid var(--line); border-radius: 999px; text-decoration: none; color: var(--ink); background: var(--bg); font-size: 0.92rem; }
 .tabs a:hover, .tabs a:focus { border-color: var(--accent); color: var(--accent); }
 .panel { display: none; }
+#en-panel { display: block; }
 .contact { font-size: 1.05rem; }
 footer { padding-top: 8px; padding-bottom: 40px; color: var(--muted); font-size: 0.9rem; }
 footer a { color: var(--accent); }
 
-/* Language selection without scripts: the page picks the panel for a URL fragment
-   (#en, #tr, #ru, #es), defaulting to English, and a visible language bar switches it. */
+/* Language selection without scripts: English is shown by default (no fragment, #en or an
+   unknown fragment); the fragment #tr, #ru or #es hides the English panel and shows that
+   language's panel, so exactly one panel is visible in every state. */
 #en, #tr, #ru, #es { scroll-margin-top: 12px; }
 #tr:target ~ #en, #ru:target ~ #en, #es:target ~ #en { display: none; }
 #tr:target ~ #tr-panel, #ru:target ~ #ru-panel, #es:target ~ #es-panel { display: block; }
@@ -112,7 +114,7 @@ footer a { color: var(--accent); }
     <p><strong>Oyunum kaydedilir mi?</strong><br>
       Yapay zekâya karşı maçın cihazına kaydedilir, menüden devam edebilirsin. Ayarların da cihazında saklanır.</p>
     <p><strong>Gizlilik</strong><br>
-      <a href="privacy.html">Gizlilik Politikası</a>’na bak.</p>
+      <a href="privacy.html#tr">Gizlilik Politikası</a>’na bak.</p>
   </section>
 
   <section class="card panel" id="ru-panel" lang="ru">
@@ -141,7 +143,7 @@ footer a { color: var(--accent); }
     <p><strong>Сохраняется ли партия?</strong><br>
       Партия против ИИ сохраняется на устройстве, и её можно продолжить из меню. Настройки тоже хранятся на устройстве.</p>
     <p><strong>Конфиденциальность</strong><br>
-      См. <a href="privacy.html">Политику конфиденциальности</a>.</p>
+      См. <a href="privacy.html#ru">Политику конфиденциальности</a>.</p>
   </section>
 
   <section class="card panel" id="es-panel" lang="es">
@@ -170,7 +172,7 @@ footer a { color: var(--accent); }
     <p><strong>¿Se guarda mi partida?</strong><br>
       La partida contra la IA se guarda en tu dispositivo para que puedas continuarla desde el menú. Tus ajustes también se guardan en el dispositivo.</p>
     <p><strong>Privacidad</strong><br>
-      Consulta la <a href="privacy.html">Política de privacidad</a>.</p>
+      Consulta la <a href="privacy.html#es">Política de privacidad</a>.</p>
   </section>
 </main>
 <footer>
