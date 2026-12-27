@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="Support page for Backgammon: You &amp; Me — support in English, Turkish, Russian and Spanish.">
+<title>Backgammon: You &amp; Me — Support</title>
+<style>
+:root { color-scheme: light dark; --bg:#f4efe6; --card:#fffdf8; --ink:#1f1a14; --muted:#6b6157; --line:#e3d9c9; --accent:#8a4b1e; --accent-ink:#ffffff; }
+@media (prefers-color-scheme: dark) { :root { --bg:#14110e; --card:#1d1915; --ink:#f3ede3; --muted:#b3a899; --line:#332c24; --accent:#e0a26b; --accent-ink:#1a130c; } }
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+header, main, footer { max-width: 760px; margin: 0 auto; padding: 0 20px; }
+header { padding-top: 40px; padding-bottom: 8px; }
+h1 { font-size: 1.9rem; line-height: 1.2; margin: 0 0 6px; letter-spacing: -0.01em; }
+.tagline { margin: 0; color: var(--muted); font-size: 1.05rem; }
+nav.langs { margin: 14px 0 0; display: flex; flex-wrap: wrap; gap: 8px; }
+nav.langs a { display: inline-block; padding: 4px 12px; border: 1px solid var(--line); border-radius: 999px; color: var(--ink); text-decoration: none; font-size: 0.9rem; background: var(--card); }
+nav.langs a:hover, nav.langs a:focus { border-color: var(--accent); color: var(--accent); }
+main { padding-bottom: 24px; }
+section.card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 20px 22px; margin: 18px 0; }
+section.card h2 { margin: 0 0 10px; font-size: 1.35rem; line-height: 1.25; }
+section.card h3 { margin: 16px 0 4px; font-size: 1.02rem; }
+p { margin: 0 0 10px; }
+ul { margin: 0 0 10px; padding-left: 1.25em; }
+li { margin: 2px 0; }
+a { color: var(--accent); }
+.tabs { display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0 6px; }
+.tabs a { display: inline-block; padding: 6px 14px; border: 1px solid var(--line); border-radius: 999px; text-decoration: none; color: var(--ink); background: var(--bg); font-size: 0.92rem; }
+.tabs a:hover, .tabs a:focus { border-color: var(--accent); color: var(--accent); }
+.panel { display: none; }
+.contact { font-size: 1.05rem; }
+footer { padding-top: 8px; padding-bottom: 40px; color: var(--muted); font-size: 0.9rem; }
+footer a { color: var(--accent); }
+
+/* Language selection without scripts: the page picks the panel for a URL fragment
+   (#en, #tr, #ru, #es), defaulting to English, and a visible language bar switches it. */
+#en, #tr, #ru, #es { scroll-margin-top: 12px; }
+#tr:target ~ #en, #ru:target ~ #en, #es:target ~ #en { display: none; }
+#tr:target ~ #tr-panel, #ru:target ~ #ru-panel, #es:target ~ #es-panel { display: block; }
+#tr:target ~ #en-panel, #ru:target ~ #en-panel, #es:target ~ #en-panel { display: none; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Backgammon: You &amp; Me</h1>
+  <p class="tagline">Support — in English, Türkçe, Русский and Español</p>
+  <nav class="langs" aria-label="Language">
+    <a href="#en">English</a>
+    <a href="#tr">Türkçe</a>
+    <a href="#ru">Русский</a>
+    <a href="#es">Español</a>
+  </nav>
+</header>
+<main>
+  <span id="tr"></span><span id="ru"></span><span id="es"></span>
+
+  <section class="card panel" id="en-panel" lang="en">
+    <h2>Support</h2>
+    <div class="tabs" aria-label="Language">
+      <a href="#en">English</a><a href="#tr">Türkçe</a><a href="#ru">Русский</a><a href="#es">Español</a>
+    </div>
+    <p>Backgammon: You &amp; Me is a two-player backgammon game for iPhone and iPad.</p>
+    <h3>Contact</h3>
+    <p class="contact">Questions, problems or suggestions: <a href="mailto:cizmeciemret@gmail.com">cizmeciemret@gmail.com</a></p>
+    <h3>Frequently asked questions</h3>
+    <p><strong>How do I play online?</strong><br>
+      Online play uses Apple Game Center. Both devices need to be signed in to Game Center (in iOS Settings), each with a different Apple account. Choose “Play with a Friend”: one player taps “Create a code” and shares the six-character code (XXX-XXX); the other taps “Enter code”, types it and taps “Join”. Or choose “Quick Play” to be matched with a random opponent. The app has no server of its own.</p>
+    <p><strong>What happens in Quick Play if nobody joins?</strong><br>
+      Quick Play searches for another online player for about 20 seconds. If nobody joins, or online play is unavailable on the device, the game continues against the AI, which is labelled as AI.</p>
+    <p><strong>Do I need an account?</strong><br>
+      No. There are no accounts, no sign-up and no passwords. Practice vs AI works on one device without Game Center.</p>
+    <p><strong>What are the rules?</strong><br>
+      A match is played to 5 points. A gammon counts 2 points. There is no doubling cube. “How to Play” in the menu explains the board and the moves.</p>
+    <p><strong>How does quick chat work?</strong><br>
+      In online games, the Chat bar offers 12 fixed phrases (Phrases) and a set of emojis (Emoji). There is no free text. Each player reads the phrases in their own language.</p>
+    <p><strong>What do Auto play, Hints and Manual do?</strong><br>
+      Auto play lets the game move your checkers for you; it is chosen per match, is never saved and is never sent to your opponent. Hints marks possible moves on the board (also “Show possible moves” in Settings). Manual plays without hints.</p>
+    <p><strong>Why did my online game stop?</strong><br>
+      The connection may have dropped, your opponent may have left, or the two devices may run different versions of the app. Update both devices and start a new game.</p>
+    <p><strong>Is my game saved?</strong><br>
+      A match against the AI is saved on your device so you can continue it from the menu. Your settings are stored on your device too.</p>
+    <p><strong>Privacy</strong><br>
+      See the <a href="privacy.html">Privacy Policy</a>.</p>
+  </section>
+
+  <section class="card panel" id="tr-panel" lang="tr">
+    <h2>Destek</h2>
+    <div class="tabs" aria-label="Dil">
+      <a href="#en">English</a><a href="#tr">Türkçe</a><a href="#ru">Русский</a><a href="#es">Español</a>
+    </div>
+    <p>Tavla: Sen &amp; Ben, iPhone ve iPad için iki kişilik bir tavla oyunudur.</p>
+    <h3>İletişim</h3>
+    <p class="contact">Sorular, sorunlar veya öneriler: <a href="mailto:cizmeciemret@gmail.com">cizmeciemret@gmail.com</a></p>
+    <h3>Sık sorulan sorular</h3>
+    <p><strong>Çevrim içi nasıl oynanır?</strong><br>
+      Çevrim içi oyun Apple Game Center üzerinden çalışır. İki cihazın da Game Center’a (iOS Ayarları’ndan) giriş yapmış olması ve farklı Apple hesapları kullanması gerekir. “Arkadaşınla Oyna” seçeneğini seç: bir oyuncu “Kod oluştur”a dokunur ve altı karakterlik kodu (XXX-XXX) paylaşır; diğeri “Kod gir”e dokunur, kodu yazar ve “Katıl”a basar. Ya da “Hızlı Oyun” ile rastgele bir rakip bul. Uygulamanın kendine ait bir sunucusu yoktur.</p>
+    <p><strong>Hızlı Oyun’da kimse katılmazsa ne olur?</strong><br>
+      Hızlı Oyun yaklaşık 20 saniye başka bir çevrim içi oyuncu arar. Kimse katılmazsa ya da cihazda çevrim içi oyun kullanılamıyorsa oyun, yapay zekâ olduğu belirtilen bir yapay zekâ rakibe karşı devam eder.</p>
+    <p><strong>Hesap gerekir mi?</strong><br>
+      Hayır. Hesap, kayıt ve şifre yoktur. Yapay Zekâ ile Alıştırma, Game Center olmadan tek cihazda çalışır.</p>
+    <p><strong>Kurallar nedir?</strong><br>
+      Oyun 5 puana kadar oynanır. Mars 2 puan sayılır. Katlama zarı yoktur. Menüdeki “Nasıl Oynanır” tahtayı ve hamleleri anlatır.</p>
+    <p><strong>Hızlı sohbet nasıl çalışır?</strong><br>
+      Çevrim içi oyunda Sohbet çubuğu 12 hazır ifade (İfadeler) ve bir emoji (Emoji) seçkisi sunar. Serbest metin yoktur. Her oyuncu ifadeleri kendi dilinde okur.</p>
+    <p><strong>Oto oyun, Oto hamle ve Manuel ne yapar?</strong><br>
+      Oto oyun, pullarını senin yerine oynatır; her maçta ayrıca seçilir, asla kaydedilmez ve rakibine gönderilmez. Oto hamle olası hamleleri tahtada işaretler (Ayarlar’da “Olası hamleleri göster” olarak da vardır). Manuel ipucu vermeden oynatır.</p>
+    <p><strong>Çevrim içi oyunum neden durdu?</strong><br>
+      Bağlantı kopmuş olabilir, rakibin oyundan ayrılmış olabilir ya da iki cihazda uygulamanın farklı sürümleri olabilir. İki cihazı da güncelleyip yeni bir oyun başlat.</p>
+    <p><strong>Oyunum kaydedilir mi?</strong><br>
+      Yapay zekâya karşı maçın cihazına kaydedilir, menüden devam edebilirsin. Ayarların da cihazında saklanır.</p>
+    <p><strong>Gizlilik</strong><br>
+      <a href="privacy.html">Gizlilik Politikası</a>’na bak.</p>
+  </section>
+
+  <section class="card panel" id="ru-panel" lang="ru">
+    <h2>Поддержка</h2>
+    <div class="tabs" aria-label="Язык">
+      <a href="#en">English</a><a href="#tr">Türkçe</a><a href="#ru">Русский</a><a href="#es">Español</a>
+    </div>
+    <p>«Нарды: Ты и Я» — игра в короткие нарды (бэкгаммон) для двоих на iPhone и iPad.</p>
+    <h3>Связаться</h3>
+    <p class="contact">Вопросы, проблемы или предложения: <a href="mailto:cizmeciemret@gmail.com">cizmeciemret@gmail.com</a></p>
+    <h3>Частые вопросы</h3>
+    <p><strong>Как играть онлайн?</strong><br>
+      Онлайн-игра работает через Apple Game Center. На обоих устройствах должен быть выполнен вход в Game Center (в «Настройках» iOS), с разными учётными записями Apple. Выберите «Игра с другом»: один игрок нажимает «Создать код» и делится кодом из шести символов (XXX-XXX); другой нажимает «Ввести код», вводит его и нажимает «Присоединиться». Или выберите «Быстрая игра», чтобы найти случайного соперника. Собственного сервера у приложения нет.</p>
+    <p><strong>Что происходит в «Быстрой игре», если никто не присоединился?</strong><br>
+      «Быстрая игра» ищет другого игрока в сети около 20 секунд. Если никто не присоединился или онлайн-игра на устройстве недоступна, партия продолжается против ИИ — он обозначен как ИИ.</p>
+    <p><strong>Нужна ли учётная запись?</strong><br>
+      Нет. Учётных записей, регистрации и паролей нет. «Тренировка с ИИ» работает на одном устройстве даже без Game Center.</p>
+    <p><strong>Какие правила?</strong><br>
+      Партия идёт до 5 очков. Марс считается за 2 очка. Кубика удвоения нет. Раздел «Правила» в меню объясняет доску и ходы.</p>
+    <p><strong>Как работает быстрый чат?</strong><br>
+      В онлайн-игре на панели «Чат» есть 12 готовых фраз («Фразы») и набор эмодзи («Эмодзи»). Свободного текста нет. Каждый игрок читает фразы на своём языке.</p>
+    <p><strong>Что делают «Автоигра», «Подсказки» и «Вручную»?</strong><br>
+      «Автоигра» позволяет игре делать ходы за вас; она выбирается для каждой партии отдельно, никогда не сохраняется и не отправляется сопернику. «Подсказки» отмечают на доске возможные ходы (это же — «Показывать возможные ходы» в «Настройки»). «Вручную» — игра без подсказок.</p>
+    <p><strong>Почему онлайн-игра остановилась?</strong><br>
+      Возможно, пропало соединение, соперник вышел из игры или на двух устройствах разные версии приложения. Обновите оба устройства и начните новую игру.</p>
+    <p><strong>Сохраняется ли партия?</strong><br>
+      Партия против ИИ сохраняется на устройстве, и её можно продолжить из меню. Настройки тоже хранятся на устройстве.</p>
+    <p><strong>Конфиденциальность</strong><br>
+      См. <a href="privacy.html">Политику конфиденциальности</a>.</p>
+  </section>
+
+  <section class="card panel" id="es-panel" lang="es">
+    <h2>Soporte</h2>
+    <div class="tabs" aria-label="Idioma">
+      <a href="#en">English</a><a href="#tr">Türkçe</a><a href="#ru">Русский</a><a href="#es">Español</a>
+    </div>
+    <p>Backgammon: Tú y Yo es un juego de backgammon para dos jugadores en iPhone y iPad.</p>
+    <h3>Contacto</h3>
+    <p class="contact">Preguntas, problemas o sugerencias: <a href="mailto:cizmeciemret@gmail.com">cizmeciemret@gmail.com</a></p>
+    <h3>Preguntas frecuentes</h3>
+    <p><strong>¿Cómo se juega en línea?</strong><br>
+      Las partidas en línea funcionan a través de Apple Game Center. Los dos dispositivos deben tener la sesión iniciada en Game Center (en Ajustes de iOS), cada uno con una cuenta de Apple distinta. Elige «Jugar con un amigo»: un jugador toca «Crear un código» y comparte el código de seis caracteres (XXX-XXX); el otro toca «Introducir código», lo escribe y toca «Unirse». O elige «Partida rápida» para que te emparejemos con un rival aleatorio. La app no tiene servidor propio.</p>
+    <p><strong>¿Qué pasa en Partida rápida si no se une nadie?</strong><br>
+      Partida rápida busca a otro jugador en línea durante unos 20 segundos. Si no se une nadie, o si el juego en línea no está disponible en el dispositivo, la partida continúa contra la IA, indicada como IA.</p>
+    <p><strong>¿Necesito una cuenta?</strong><br>
+      No. No hay cuentas, ni registro, ni contraseñas. «Practicar contra la IA» funciona en un solo dispositivo sin Game Center.</p>
+    <p><strong>¿Cuáles son las reglas?</strong><br>
+      La partida se juega hasta 5 puntos. Un gammon cuenta 2 puntos. No hay dado de doblar. «Cómo jugar», en el menú, explica el tablero y los movimientos.</p>
+    <p><strong>¿Cómo funciona el chat rápido?</strong><br>
+      En las partidas en línea, la barra Chat ofrece 12 frases preparadas (Frases) y una selección de emojis (Emoji). No hay texto libre. Cada jugador lee las frases en su idioma.</p>
+    <p><strong>¿Qué hacen Automático, Ayudas y Manual?</strong><br>
+      Automático permite que el juego mueva tus fichas por ti; se elige en cada partida, nunca se guarda y nunca se envía a tu rival. Ayudas marca las jugadas posibles en el tablero (también «Mostrar jugadas posibles» en Ajustes). Manual juega sin ayudas.</p>
+    <p><strong>¿Por qué se detuvo mi partida en línea?</strong><br>
+      Puede que se haya perdido la conexión, que tu rival haya salido de la partida o que los dos dispositivos tengan versiones distintas de la app. Actualiza los dos dispositivos y empieza una partida nueva.</p>
+    <p><strong>¿Se guarda mi partida?</strong><br>
+      La partida contra la IA se guarda en tu dispositivo para que puedas continuarla desde el menú. Tus ajustes también se guardan en el dispositivo.</p>
+    <p><strong>Privacidad</strong><br>
+      Consulta la <a href="privacy.html">Política de privacidad</a>.</p>
+  </section>
+</main>
+<footer>
+  <p>© 2026 Emre Cizmeci — <a href="privacy.html">Privacy Policy</a></p>
+</footer>
+</body>
+</html>
